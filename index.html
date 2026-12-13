@@ -43,7 +43,7 @@ input[type=text],select{width:100%;padding:11px;border:2px solid var(--ink);bord
 </div></main>
 <script>
 const WHATSAPP='525646737642';
-const BASE=location.hostname.endsWith('github.io')?location.origin+location.pathname:'https://claude.ai/artifact/P7EUFVXUrxGr71Df3aRBRJ';
+const BASE=location.protocol==='https:'&&!location.hostname.includes('claude')?location.origin+location.pathname:'https://claude.ai/artifact/P7EUFVXUrxGr71Df3aRBRJ';
 const $=i=>document.getElementById(i),N=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
 document.querySelector('.days').insertAdjacentHTML('beforeend',N.map((n,i)=>`<label><input type="checkbox" value="${i}"><span>${n}</span></label>`).join(''));
 const h=x=>(x%12||12)+':00 '+(x<12?'am':x==12?'pm':'pm');
